@@ -1,8 +1,9 @@
+import { Link } from 'react-router-dom'
 const Header = () => {
     return (
         <nav id='navbar'>
-            <a href="/">Produits</a>
-            <a href="/cart">Panier(TODO : Afficher la taille du panier)</a>
+            <Link to="/">Produits</Link>
+            <Link to="/cart">Panier(TODO : Afficher la taille du panier)</Link>
         </nav>
     )
 };

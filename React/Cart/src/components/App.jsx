@@ -1,3 +1,4 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Header from "./Header";
 import ProductPage from "./ProductPage";
 import Cart from "./Cart";
@@ -5,10 +6,16 @@ import Cart from "./Cart";
 export default function App() {
   return (
     <>
-      <h1>TODO : séparer en 2 routes la page de produits (/) et le panier (/cart) dans Header</h1>
-      <Header></Header>
-      <ProductPage />
-      <Cart />
+      <BrowserRouter>
+        <Header></Header>
+        <Routes>
+
+          <Route path={'/'} element={<ProductPage />}> </Route>
+
+          <Route path={'/cart'} element={<Cart/>}> </Route>
+
+        </Routes>
+      </BrowserRouter>
     </>
   );
 }

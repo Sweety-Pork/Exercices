@@ -5,6 +5,9 @@ export const ACTIONS = {
 };
 export default function reducer(state, action) {
     switch (action.type) {
+        case ACTIONS.ADD:
+        case ACTIONS.DELETE:
+        case ACTIONS.EMPTY:
         default:
             return state;
     }
